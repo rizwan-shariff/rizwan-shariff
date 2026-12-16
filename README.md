@@ -118,7 +118,7 @@ Smart India Hackathon project built with a team to solve a real-world problem st
 
 <div align="center">
   <a href="https://leetcode.com/u/3GasfAhrSD/">
-    <img src="https://leetcard.jacoblin.cool/3GasfAhrSD?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats and Heatmap" />
+    <img src="https://leetcard.jacoblin.cool/3GasfAhrSD?theme=dark&font=JetBrains%20Mono" alt="LeetCode Stats and Heatmap" />
   </a>
 </div>
 
