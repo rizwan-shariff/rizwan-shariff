@@ -1,164 +1,132 @@
-<!-- Banner with animated waving effect -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Rizwan%20Shariff%20S%20M&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Builder&descAlignY=58&descSize=18" width="100%"/>
+# Rizwan Shariff S M
 
-<!-- Animated typing headline -->
-<a href="https://github.com/rizwan-shariff">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+scalable+AI+systems;Shipping+AI-powered+products;Clean+architecture.+Fast+iteration.;Open+to+interesting+problems+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+**B.E. Computer Science & Engineering · NIE, Mysuru**
 
-<br/>
-
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/rizwanshariffsm/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://leetcode.com/u/3GasfAhrSD/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-<a href="mailto:rizwanshariffsm07@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<p>
+  <a href="https://www.linkedin.com/in/rizwanshariffsm/">
+    <img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=FFA116" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/3GasfAhrSD/">
+    <img src="https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  </a>
+  <a href="mailto:rizwanshariffsm07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=FFA116" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+Undergraduate CSE student at **The National Institute of Engineering (NIE), Mysuru**. I write C, Java, and Python, build practical web and AI tools, and practice algorithmic problem-solving on LeetCode.
 
-```ts
-const rizwan = {
-  role: "Senior Software Engineer",
-  location: "Bengaluru, India 🇮🇳",
-  focus: ["Full-Stack Development", "AI/LLM Applications", "System Design"],
-  currentlyBuilding: "AI Interview Simulator",
-  languages: ["TypeScript", "JavaScript", "Python"],
-  philosophy: "Make it work, make it right, make it fast.",
-  funFact: "I turn coffee into type-safe code ☕",
-} as const;
-```
+### Core Stack
 
-- 🔭 Currently working on **AI-powered products** with TypeScript and LLMs
-- 🏆 Built **SIH Team Kavach** for Smart India Hackathon
-- 🧠 Interested in **distributed systems, developer experience and applied AI**
-- 💬 Ask me about **React, Node.js, API design, and shipping fast**
+<p>
+  <img src="https://img.shields.io/badge/C-1A1A1A?style=for-the-badge&logo=c&logoColor=FFA116" alt="C" />
+  <img src="https://img.shields.io/badge/Java-1A1A1A?style=for-the-badge&logo=openjdk&logoColor=FFA116" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=FFA116" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1A1A?style=for-the-badge&logo=typescript&logoColor=FFA116" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-1A1A1A?style=for-the-badge&logo=javascript&logoColor=FFA116" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-1A1A1A?style=for-the-badge&logo=postgresql&logoColor=FFA116" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-1A1A1A?style=for-the-badge&logo=git&logoColor=FFA116" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-1A1A1A?style=for-the-badge&logo=linux&logoColor=FFA116" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-1A1A1A?style=for-the-badge&logo=docker&logoColor=FFA116" alt="Docker" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### Featured Projects
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,cpp,bash&theme=dark" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,redux,vite&theme=dark" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,postgres,mongodb,redis,prisma&theme=dark" />
-
-**Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,nginx,linux,git,vercel&theme=dark" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=vscode,postman,figma,jest,notion,github&theme=dark" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ [AI Interview Simulator](https://github.com/rizwan-shariff/AI-Interview-Simulator)
-AI-driven mock interview platform that simulates real interview rounds and gives feedback.
+#### [Class Radar](https://github.com/rizwan-shariff/Class-Radar)
+Classroom and schedule tracking utility built for students.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![AI](https://img.shields.io/badge/AI-LLM-7c3aed?style=flat-square)
-
-<a href="https://github.com/rizwan-shariff/AI-Interview-Simulator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-shariff&repo=AI-Interview-Simulator&theme=tokyonight&hide_border=true" /></a>
+<a href="https://github.com/rizwan-shariff/Class-Radar">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-shariff&repo=Class-Radar&bg_color=1A1A1A&title_color=FFA116&icon_color=FFA116&text_color=EFF1F6&border_color=303030" alt="Class Radar" />
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [SIH Team Kavach](https://github.com/rizwan-shariff/SIH-Team-Kavach)
-Smart India Hackathon project built with a team to solve a real-world problem.
+#### [AI Interview Simulator](https://github.com/rizwan-shariff/AI-Interview-Simulator)
+Mock interview platform using LLMs to simulate technical rounds and generate structured feedback.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Hackathon](https://img.shields.io/badge/SIH-Hackathon-orange?style=flat-square)
+<a href="https://github.com/rizwan-shariff/AI-Interview-Simulator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-shariff&repo=AI-Interview-Simulator&bg_color=1A1A1A&title_color=FFA116&icon_color=FFA116&text_color=EFF1F6&border_color=303030" alt="AI Interview Simulator" />
+</a>
 
-<a href="https://github.com/rizwan-shariff/SIH-Team-Kavach"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-shariff&repo=SIH-Team-Kavach&theme=tokyonight&hide_border=true" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [SIH Team Kavach](https://github.com/rizwan-shariff/SIH-Team-Kavach)
+Smart India Hackathon project built with a team to address a real-world problem statement.
+
+<a href="https://github.com/rizwan-shariff/SIH-Team-Kavach">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rizwan-shariff&repo=SIH-Team-Kavach&bg_color=1A1A1A&title_color=FFA116&icon_color=FFA116&text_color=EFF1F6&border_color=303030" alt="SIH Team Kavach" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<details open>
+<summary><strong>Highlights &amp; Achievements</strong></summary>
+<br/>
+
+- **Smart India Hackathon** — Built *Team Kavach* as part of a team submission.
+- **DSA &amp; Competitive Coding** — Active problem solver on [LeetCode](https://leetcode.com/u/3GasfAhrSD/).
+- **Coursework &amp; Systems** — Pursuing B.E. in CSE at NIE, Mysuru with focus on core CS fundamentals and applied development.
+
+</details>
 
 </td>
 </tr>
 </table>
-</div>
 
 ---
 
-## 📊 GitHub Stats
+### LeetCode Progress
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rizwan-shariff&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa&icon_color=7c3aed&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwan-shariff&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=a78bfa" />
+  <a href="https://leetcode.com/u/3GasfAhrSD/">
+    <img src="https://leetcard.jacoblin.cool/3GasfAhrSD?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats and Heatmap" />
+  </a>
+</div>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rizwan-shariff&theme=tokyonight&hide_border=true&background=0f0c29&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" />
+<div align="center">
+  <a href="https://leetcode.com/u/3GasfAhrSD/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
+      <img alt="LeetCode snake animation" src="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
+    </picture>
+  </a>
+</div>
+
+---
+
+<details>
+<summary><strong>GitHub Activity &amp; Stats</strong> (click to expand)</summary>
+<br/>
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rizwan-shariff&show_icons=true&bg_color=1A1A1A&title_color=FFA116&icon_color=FFA116&text_color=EFF1F6&border_color=303030&count_private=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwan-shariff&layout=compact&bg_color=1A1A1A&title_color=FFA116&text_color=EFF1F6&border_color=303030" alt="Top Languages" />
+</div>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rizwan-shariff&theme=tokyonight" />
-
-</div>
-
----
-
-## 🧩 LeetCode Progress
-
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
-  <img alt="LeetCode snake animation" src="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
-</picture>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rizwan-shariff&background=1A1A1A&border=303030&ring=FFA116&fire=FFA116&currStreakLabel=FFA116&sideLabels=EFF1F6&currStreakNum=EFF1F6&sideNums=EFF1F6&dates=9CA3AF" alt="GitHub Streak" />
 </div>
 
-
----
-
-
-
----
-
-## 🧭 What I Bring to a Team
-
-| 🏗️ Architecture | ⚡ Performance | 🔐 Quality |
-|---|---|---|
-| System design, REST/GraphQL APIs, scalable services | Caching, query optimization, lean bundles | Testing, code reviews, CI/CD, type safety |
-
-| 🤝 Leadership | 🤖 AI | 🚢 Delivery |
-|---|---|---|
-| Mentoring, pairing, technical decisions | LLM integrations, prompt design, AI UX | Ship early, iterate with feedback |
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-I'm always up for talking about **engineering, AI, and building cool things.**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=%22Talk+is+cheap.+Show+me+the+code.%22+%E2%80%94+Linus+Torvalds" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-</div>
+</details>
