@@ -9,15 +9,17 @@
 
 <br/><br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/rizwanshariffsm/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/rizwanshariffsm/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/3GasfAhrSD/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=1A1A1A" alt="LeetCode" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/3GasfAhrSD/" target="_blank">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="36" height="36" alt="LeetCode" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:rizwanshariffsm07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Email" />
   </a>
 </p>
 
@@ -25,7 +27,7 @@
 
 ---
 
-Undergraduate Computer Science and Engineering student at **The National Institute of Engineering (NIE), Mysuru**. My core focus is **C++** and **Java** for problem-solving and systems fundamentals, alongside **Node.js**, **Python**, **RAG pipelines**, and **automated workflows** for building practical applications.
+Computer Science undergraduate focused on algorithmic problem-solving, systems fundamentals, and building practical backend and AI-driven applications. Interested in clean architecture, automated workflows, and shipping tools that solve real-world problems.
 
 ### Tech Stack
 
