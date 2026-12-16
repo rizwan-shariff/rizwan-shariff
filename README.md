@@ -143,6 +143,7 @@ Smart India Hackathon project built with a team to solve a real-world problem st
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=rizwan-shariff&show_icons=true&bg_color=141414&title_color=FFA116&icon_color=00B8A3&text_color=EFF1F6&border_color=2E2E2E&count_private=true" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwan-shariff&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=141414&title_color=FFA116&text_color=EFF1F6&border_color=2E2E2E" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwan-shariff&layout=compact&bg_color=141414&title_color=FFA116&text_color=EFF1F6&border_color=2E2E2E" alt="Top Languages" />
 </div>
 
 <br/>
