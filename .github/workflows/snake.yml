@@ -1,4 +1,4 @@
-name: Generate Green Activity Snake
+name: Generate LeetCode Green Snake
 
 on:
   schedule:
@@ -16,13 +16,180 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate Dark and Light Green Snakes
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/leetcode-snake-dark.svg?palette=github-dark&color_snake=39d353
-            dist/leetcode-snake.svg?palette=github-light&color_snake=26a641
+      - name: Generate LeetCode Heatmap Snake SVGs
+        run: |
+          python3 - << 'EOF'
+          import datetime
+          import json
+          import os
+          import urllib.request
+
+          USERNAME = "3GasfAhrSD"
+          URL = "https://leetcode.com/graphql"
+          QUERY = {
+              "query": """
+              query userCalendar($username: String!) {
+                matchedUser(username: $username) {
+                  userCalendar {
+                    submissionCalendar
+                  }
+                }
+              }
+              """,
+              "variables": {"username": USERNAME},
+          }
+
+          req = urllib.request.Request(
+              URL,
+              data=json.dumps(QUERY).encode("utf-8"),
+              headers={
+                  "Content-Type": "application/json",
+                  "User-Agent": "Mozilla/5.0",
+                  "Referer": f"https://leetcode.com/u/{USERNAME}/",
+              },
+          )
+
+          calendar = {}
+          try:
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  payload = json.loads(resp.read().decode("utf-8"))
+                  raw = payload["data"]["matchedUser"]["userCalendar"]["submissionCalendar"]
+                  for ts, count in json.loads(raw).items():
+                      d = datetime.datetime.fromtimestamp(int(ts), tz=datetime.timezone.utc).date()
+                      calendar[d] = calendar.get(d, 0) + int(count)
+          except Exception as e:
+              print(f"Warning: could not fetch LeetCode calendar ({e}), using empty grid.")
+
+          # Build 53-week x 7-day grid ending today (UTC)
+          today = datetime.datetime.now(tz=datetime.timezone.utc).date()
+          # Align start to Sunday 52 weeks ago
+          days_since_sunday = (today.weekday() + 1) % 7
+          end_of_grid = today
+          start_of_grid = end_of_grid - datetime.timedelta(days=52 * 7 + days_since_sunday)
+
+          COLS, ROWS = 53, 7
+          grid = [[0 for _ in range(ROWS)] for _ in range(COLS)]
+          max_count = max(calendar.values(), default=1)
+
+          for c in range(COLS):
+              for r in range(ROWS):
+                  day = start_of_grid + datetime.timedelta(days=c * 7 + r)
+                  if day <= today:
+                      cnt = calendar.get(day, 0)
+                      if cnt == 0:
+                          lvl = 0
+                      elif cnt <= max(1, max_count * 0.25):
+                          lvl = 1
+                      elif cnt <= max(2, max_count * 0.50):
+                          lvl = 2
+                      elif cnt <= max(3, max_count * 0.75):
+                          lvl = 3
+                      else:
+                          lvl = 4
+                      grid[c][r] = lvl
+
+          # Serpentine path across all 53x7 cells
+          path = []
+          for c in range(COLS):
+              row_range = range(ROWS) if c % 2 == 0 else range(ROWS - 1, -1, -1)
+              for r in row_range:
+                  path.append((c, r))
+
+          CELL = 12
+          GAP = 3
+          STEP = CELL + GAP
+          PAD = 12
+          WIDTH = COLS * STEP - GAP + PAD * 2
+          HEIGHT = ROWS * STEP - GAP + PAD * 2
+          DURATION = 18.0
+          SNAKE_LEN = 5
+          TOTAL = len(path)
+
+          def build_svg(bg_colors, snake_color):
+              lines = [
+                  f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}">',
+                  "<style>",
+              ]
+
+              # Keyframes for snake segments
+              for seg in range(SNAKE_LEN):
+                  frames = []
+                  for i in range(TOTAL):
+                      idx = (i - seg) % TOTAL
+                      c, r = path[idx]
+                      x = PAD + c * STEP
+                      y = PAD + r * STEP
+                      pct = (i / TOTAL) * 100
+                      frames.append(f"{pct:.2f}%{{transform:translate({x}px,{y}px)}}")
+                  c0, r0 = path[(-seg) % TOTAL]
+                  frames.append(f"100%{{transform:translate({PAD + c0 * STEP}px,{PAD + r0 * STEP}px)}}")
+                  lines.append(f"@keyframes s{seg}{{{''.join(frames)}}}")
+                  opacity = max(0.35, 1.0 - seg * 0.14)
+                  lines.append(
+                      f".seg{seg}{{fill:{snake_color};opacity:{opacity:.2f};"
+                      f"animation:s{seg} {DURATION}s linear infinite;}}"
+                  )
+
+              # Cell eat animation for active cells
+              for idx, (c, r) in enumerate(path):
+                  lvl = grid[c][r]
+                  if lvl > 0:
+                      eat_pct = (idx / TOTAL) * 100
+                      t1 = max(0.0, eat_pct - 0.1)
+                      t2 = min(99.8, eat_pct + 0.1)
+                      lines.append(
+                          f"@keyframes c_{c}_{r}{{"
+                          f"0%,{t1:.2f}%{{fill:{bg_colors[lvl]}}}"
+                          f"{t2:.2f}%,99.9%{{fill:{bg_colors[0]}}}"
+                          f"100%{{fill:{bg_colors[lvl]}}}"
+                          f"}}"
+                      )
+
+              lines.append("</style>")
+
+              # Draw grid cells
+              for c in range(COLS):
+                  for r in range(ROWS):
+                      x = PAD + c * STEP
+                      y = PAD + r * STEP
+                      lvl = grid[c][r]
+                      fill = bg_colors[lvl]
+                      if lvl > 0:
+                          lines.append(
+                              f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" '
+                              f'fill="{fill}" style="animation:c_{c}_{r} {DURATION}s linear infinite"/>'
+                          )
+                      else:
+                          lines.append(
+                              f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" fill="{fill}"/>'
+                          )
+
+              # Draw snake segments (tail first so head is on top)
+              for seg in range(SNAKE_LEN - 1, -1, -1):
+                  size = CELL if seg == 0 else max(7, CELL - seg)
+                  offset = (CELL - size) / 2
+                  lines.append(
+                      f'<rect class="seg{seg}" x="{offset:.1f}" y="{offset:.1f}" '
+                      f'width="{size}" height="{size}" rx="3"/>'
+                  )
+
+              lines.append("</svg>")
+              return "\n".join(lines)
+
+          os.makedirs("dist", exist_ok=True)
+
+          # LeetCode Dark & Light Green Palettes
+          dark_colors = ["#282828", "#016620", "#109932", "#28c244", "#7fe18b"]
+          light_colors = ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]
+
+          with open("dist/leetcode-snake-dark.svg", "w", encoding="utf-8") as f:
+              f.write(build_svg(dark_colors, "#2cbb5d"))
+
+          with open("dist/leetcode-snake.svg", "w", encoding="utf-8") as f:
+              f.write(build_svg(light_colors, "#2cbb5d"))
+
+          print("Generated dist/leetcode-snake-dark.svg and dist/leetcode-snake.svg")
+          EOF
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4.0.0
