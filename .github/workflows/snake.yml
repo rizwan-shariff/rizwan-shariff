@@ -1,30 +1,31 @@
-name: LeetCode Snake
+name: Generate Vibrant LeetCode-Themed Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # daily at midnight UTC
-  workflow_dispatch:       # manual run button
+    - cron: "0 0 * * *"
+  workflow_dispatch:
   push:
-    branches: [main]
-
-permissions:
-  contents: write
+    branches:
+      - main
 
 jobs:
   generate:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
+    timeout-minutes: 5
 
-      - name: Generate LeetCode snake SVGs
-        env:
-          LEETCODE_USER: 3GasfAhrSD
-          OUT_DIR: dist
-        run: python3 .github/scripts/leetcode_snake.py
+    steps:
+      - name: Generate Dark & Light LeetCode-Palette Snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/leetcode-snake-dark.svg?palette=github-dark&color_snake=00b8a3&color_dots=#222222,#663c00,#a86200,#e08600,#ffa116
+            dist/leetcode-snake.svg?palette=github-light&color_snake=00b8a3&color_dots=#ebedf0,#ffe0a3,#ffc14d,#ffa116,#cc7a00
 
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v4.0.0
         with:
           target_branch: output
           build_dir: dist
