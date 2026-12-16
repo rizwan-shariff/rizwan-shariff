@@ -1,7 +1,7 @@
 <!-- Vibrant Animated Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:78350F,100:FFA116&height=210&section=header&text=Rizwan%20Shariff%20S%20M&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.E.%20CSE%20%40%20NIE%20Mysuru%20%E2%80%A2%20C%2B%2B%20%7C%20Java%20%7C%20Node.js%20%7C%20RAG%20%7C%20Workflows&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:78350F,100:FFA116&height=210&section=header&text=Rizwan%20Shariff%20S%20M&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.E.%20CSE%20%20%E2%80%A2%20C%2B%2B%20%7C%20Java%20%7C%20Node.js%20%7C%20RAG%20%7C%20Workflows&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 
 <a href="https://github.com/rizwan-shariff">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=FFA116&center=true&vCenter=true&width=720&lines=C%2B%2B+and+Java+Core+%E2%80%A2+DSA+and+Problem+Solving;Backend+Engineering+with+Node.js+and+Python;Building+RAG+Pipelines+and+Automated+Workflows;Pursuing+B.E.+in+CSE+at+NIE+Mysuru" alt="Typing Animation" />
