@@ -114,7 +114,7 @@ Smart India Hackathon project built with a team to solve a real-world problem st
 
 ---
 
-### LeetCode Progress & Activity Snake
+### LeetCode Heatmap & Activity Snake
 
 <div align="center">
   <a href="https://leetcode.com/u/3GasfAhrSD/">
@@ -129,7 +129,7 @@ Smart India Hackathon project built with a team to solve a real-world problem st
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
-      <img alt="Activity Snake" src="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
+      <img alt="LeetCode snake animation" src="https://raw.githubusercontent.com/rizwan-shariff/rizwan-shariff/output/leetcode-snake.svg" />
     </picture>
   </a>
 </div>
