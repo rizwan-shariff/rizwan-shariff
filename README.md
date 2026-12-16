@@ -34,26 +34,18 @@ Undergraduate Computer Science and Engineering student at **The National Institu
 **Core Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1A1A1A" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,py,ts,js,postgres&theme=dark" alt="Core Languages" />
 </p>
 
-**Backend, AI and Workflows**
+**Backend, DevOps & Workflows**
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-1A1A1A?style=for-the-badge&logo=express&logoColor=FFA116" alt="Express" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/RAG_Pipelines-FFA116?style=for-the-badge&logo=openai&logoColor=1A1A1A" alt="RAG Pipelines" />
-  <img src="https://img.shields.io/badge/Agentic_Workflows-00B8A3?style=for-the-badge&logo=langchain&logoColor=1A1A1A" alt="Agentic Workflows" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=1A1A1A" alt="Linux" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,docker,githubactions,git,linux&theme=dark" alt="Backend and Tools" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/RAG_Pipelines-1A1A1A?style=for-the-badge&logo=openai&logoColor=FFA116" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/Agentic_Workflows-1A1A1A?style=for-the-badge&logo=langchain&logoColor=00B8A3" alt="Agentic Workflows" />
 </p>
 
 </div>
