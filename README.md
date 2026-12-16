@@ -1,10 +1,10 @@
-<!-- Vibrant LeetCode-Themed Animated Header -->
+<!-- Vibrant Animated Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:78350F,100:FFA116&height=210&section=header&text=Rizwan%20Shariff%20S%20M&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.E.%20CSE%20%40%20NIE%20Mysuru%20%E2%80%A2%20C%2B%2B%20%7C%20Java%20%7C%20Node.js%20%7C%20RAG%20%26%20Workflows&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,50:78350F,100:FFA116&height=210&section=header&text=Rizwan%20Shariff%20S%20M&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.E.%20CSE%20%40%20NIE%20Mysuru%20%E2%80%A2%20C%2B%2B%20%7C%20Java%20%7C%20Node.js%20%7C%20RAG%20%7C%20Workflows&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 
 <a href="https://github.com/rizwan-shariff">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=FFA116&center=true&vCenter=true&width=720&lines=C%2B%2B+%26+Java+Core+%E2%80%A2+DSA+%26+Problem+Solving;Backend+Engineering+with+Node.js+%26+Python;Building+RAG+Pipelines+%26+Automated+Workflows;Shipping+Class+Radar+%26+Practical+Tools" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=FFA116&center=true&vCenter=true&width=720&lines=C%2B%2B+and+Java+Core+%E2%80%A2+DSA+and+Problem+Solving;Backend+Engineering+with+Node.js+and+Python;Building+RAG+Pipelines+and+Automated+Workflows;Pursuing+B.E.+in+CSE+at+NIE+Mysuru" alt="Typing Animation" />
 </a>
 
 <br/><br/>
@@ -25,7 +25,7 @@
 
 ---
 
-Undergraduate Computer Science & Engineering student at **The National Institute of Engineering (NIE), Mysuru**. My core focus is **C++** and **Java** for problem-solving and systems fundamentals, alongside **Node.js**, **Python**, **RAG pipelines**, and **automated workflows** for building practical applications.
+Undergraduate Computer Science and Engineering student at **The National Institute of Engineering (NIE), Mysuru**. My core focus is **C++** and **Java** for problem-solving and systems fundamentals, alongside **Node.js**, **Python**, **RAG pipelines**, and **automated workflows** for building practical applications.
 
 ### Tech Stack
 
@@ -42,14 +42,14 @@ Undergraduate Computer Science & Engineering student at **The National Institute
   <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-**Backend, AI & Workflows**
+**Backend, AI and Workflows**
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-1A1A1A?style=for-the-badge&logo=express&logoColor=FFA116" alt="Express" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/RAG_%26_LLMs-FFA116?style=for-the-badge&logo=openai&logoColor=1A1A1A" alt="RAG and LLMs" />
-  <img src="https://img.shields.io/badge/Agentic_Workflows-00B8A3?style=for-the-badge&logo=langchain&logoColor=1A1A1A" alt="Workflows" />
+  <img src="https://img.shields.io/badge/RAG_Pipelines-FFA116?style=for-the-badge&logo=openai&logoColor=1A1A1A" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/Agentic_Workflows-00B8A3?style=for-the-badge&logo=langchain&logoColor=1A1A1A" alt="Agentic Workflows" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -103,8 +103,8 @@ Smart India Hackathon project built with a team to solve a real-world problem st
 <br/>
 
 - **Smart India Hackathon** — Built *Team Kavach* with a team for SIH.
-- **DSA &amp; Problem Solving** — Consistent practice in C++ &amp; Java on [LeetCode](https://leetcode.com/u/3GasfAhrSD/).
-- **Applied AI &amp; Systems** — Building RAG pipelines, workflow automations, and student utilities like *Class Radar*.
+- **DSA &amp; Problem Solving** — Consistent practice in C++ and Java on [LeetCode](https://leetcode.com/u/3GasfAhrSD/).
+- **Applied AI &amp; Systems** — Building RAG pipelines, workflow automations, and practical student tools.
 
 </details>
 
@@ -142,7 +142,7 @@ Smart India Hackathon project built with a team to solve a real-world problem st
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=rizwan-shariff&show_icons=true&bg_color=141414&title_color=FFA116&icon_color=00B8A3&text_color=EFF1F6&border_color=2E2E2E&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwan-shariff&bg_color=141414&title_color=FFA116&text_color=EFF1F6&border_color=2E2E2E" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizwan-shariff&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=141414&title_color=FFA116&text_color=EFF1F6&border_color=2E2E2E" alt="Top Languages" />
 </div>
 
 <br/>
